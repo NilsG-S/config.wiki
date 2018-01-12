@@ -1,7 +1,35 @@
 # Docker Commands
 
+Docker build image:
+
+- `docker build .` builds current directory.
+- `docker build -t <image_id> .` builds current directory with <image_id>.
+
 To work in a docker container:
 
-1. `docker run -d -it <image_id>`
+1. `docker run -dit <image_id>`
 2. `docker exec -it <container_id> bash`
 3. Repeat 2 as needed for more shells
+
+List containers:
+
+- `docker ps`
+- `docker ps -a` to list all containers (including exited containers)
+
+Stop containers:
+
+- `docker stop <container_id>`
+
+Remove containers:
+
+- `docker rm <container_id>`
+
+Note: containers must be stopped before removal.
+
+List images:
+
+- `docker images`
+
+Remove images:
+
+- `docker rmi <image_id>`
