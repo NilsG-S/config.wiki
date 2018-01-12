@@ -3,7 +3,7 @@
 Docker build image:
 
 - `docker build .` builds current directory.
-- `docker build -t <image_id> .` builds current directory with <image_id>.
+- `docker build -t <image_id> .` builds current directory with `<image_id>` as the image name.
 
 To work in a docker container:
 
