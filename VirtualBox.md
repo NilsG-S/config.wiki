@@ -1,6 +1,9 @@
 # Setup
 
-1. Install Guest Additions
+## Ubuntu 16.04
+
+1. Install the OS, downloading updates
+2. Install Guest Additions
     1. Make sure you have the latest version of VirtualBox
     2. `sudo apt-get update`
     3. `sudo apt-get upgrade`
