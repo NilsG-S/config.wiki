@@ -14,7 +14,7 @@
         7. Restart
     - Automated
         1. `sudo apt-get install update`
-        2. `sudo apt-get install virtualbox-guest-dkms`
+        2. `sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
 8. Modify Settings:
     - Machine => Settings => General => Advanced => Shared Clipboard
     - Machine => Settings => General => Advanced => Drag'n'Drop
