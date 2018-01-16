@@ -15,7 +15,8 @@
     - Automated
         1. `sudo apt-get install update`
         2. `sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
-8. Modify Settings:
+3. Modify Settings:
     - Machine => Settings => General => Advanced => Shared Clipboard
     - Machine => Settings => General => Advanced => Drag'n'Drop
     - View => Auto-Resize Guest Display (checked)
+4. Install Git: `sudo apt-get install git`
