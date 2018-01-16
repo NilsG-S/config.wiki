@@ -1,6 +1,6 @@
 # Setup
 
-## Ubuntu 16.04
+## Ubuntu Desktop 16.04
 
 1. Install the OS, downloading updates
 2. Install Guest Additions
@@ -20,3 +20,11 @@
     - Machine => Settings => General => Advanced => Drag'n'Drop
     - View => Auto-Resize Guest Display (checked)
 4. Install Git: `sudo apt-get install git`
+
+## Ubuntu Server 16.04
+
+1. Install the OS, downloading updates
+2. Modify Settings:
+    - Machine => Settings => General => Advanced => Shared Clipboard
+    - View => Auto-Resize Guest Display (checked)
+3. Install Git: `sudo apt-get install git`
