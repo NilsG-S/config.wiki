@@ -35,5 +35,6 @@ Attempting to just use ssh into a headless instance:
 - edit `/etc/ssh/sshd_config`
     - `PermitRootLogin yes` allows for ssh so I can do the initial key setup. I could also use a USB drive if that gets too complicated.
 - `sudo systemctl restart sshd.service` or `sudo service reload ssh`
+- Forward port 22 (ssh port) of guest to client in VirtualBox.
 - On the client: `ssh 127.0.0.1`
     - For some reason I keep on getting permission denied.
