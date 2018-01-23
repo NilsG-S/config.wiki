@@ -31,6 +31,8 @@
 
 Attempting to just use ssh into a headless instance:
 
+Attempt 1:
+
 - `sudo apt install openssh-server`
 - edit `/etc/ssh/sshd_config`
     - `PermitRootLogin yes` allows for ssh so I can do the initial key setup. I could also use a USB drive if that gets too complicated.
@@ -38,3 +40,10 @@ Attempting to just use ssh into a headless instance:
 - Forward port 22 (ssh port) of guest to client in VirtualBox.
 - On the client: `ssh 127.0.0.1`
     - For some reason I keep on getting permission denied.
+
+Attempt 2:
+
+1. `sudo apt install openssh-server`
+2. If the last interface has no `inet` value
+    1. `sudo vi /etc/network/interfaces`: add another set of configurations for it
+    2. `sudo service networking restart`
