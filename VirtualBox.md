@@ -43,7 +43,10 @@ Attempt 1:
 
 Attempt 2:
 
-1. `sudo apt install openssh-server`
-2. If the last interface has no `inet` value
+1. Add a second adapter to VM => Settings => Network => Adapter 2 with the following values:
+    - Attached to: "Host-only Adapter"
+    - Name: "VirtualBox Host-Only Ethernet Adapter"
+2. `sudo apt install openssh-server`
+3. If the last interface has no `inet` value
     1. `sudo vi /etc/network/interfaces`: add another set of configurations for it
     2. `sudo service networking restart`
