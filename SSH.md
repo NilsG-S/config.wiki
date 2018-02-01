@@ -19,7 +19,18 @@ Host github.com
   AddKeysToAgent yes
 ```
 
+- `Host` indicates the nickname for the SSH host.
+    - So you should be able to `ssh <nickname>` and hit the real URL
+- `HostName` indicates the real URL for the host
 
+Note: using nicknames for Git hosts often won't work, so it's better to use the real URL
+
+## Bad Owner or Permissions Errors
+
+If you're trying to use SSH and get errors talking about your config file, you may have to change the permissions on it.
+
+1. Change permissions to be read/write for user **only**: `chmod 600 ~/.ssh/config`
+2. If that doesn't fix it, change the file owner to the current user (don't sudo!): `chown $USER ~/.ssh/config`
 
 # Using SSH
 
