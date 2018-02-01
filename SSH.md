@@ -19,8 +19,21 @@ Host github.com
   AddKeysToAgent yes
 ```
 
+
+
 # Using SSH
 
 1. Start the SSH agent: `eval $(ssh-agent -s)`
 2. Add the SSH identity (only necessary if the key isn't in `config`): `ssh-add ~/.ssh/<file_path>`
 3. Start using git and enter the key passphrase when necessary
+
+## Switching from HTTPS to SSH
+
+If Git is still asking for a username and password after you set up your ssh keys, you may need to switch the repository from HTTPS to SSH.
+
+1. Check origin type: `git remote -v`
+2. If necessary, change origin type: `git remote set-url origin git@github.com:name/repo`
+
+# Useful Commands
+
+- List identities in SSH agent: `ssh-add -l`
