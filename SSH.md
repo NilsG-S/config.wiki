@@ -7,6 +7,7 @@
 - Generating an SSH key: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
     - Enter file name/path in `~/.ssh/`
     - Enter a passphrase
+    - Note: `-C "your_email@example"` is only specified by GitHub
 - Use whatever methodology the Git host specifies to supply the public key (file ending in `.pub`)
 
 ## SSH Config
@@ -36,9 +37,9 @@ If you're trying to use SSH and get errors talking about your config file, you m
 
 1. Start the SSH agent: `eval $(ssh-agent -s)`
 2. Add the SSH identity (only necessary if the key isn't in `config`): `ssh-add ~/.ssh/<file_path>`
-3. Start using git and enter the key passphrase when necessary
+3. Enter the key passphrase when necessary
 
-## Switching from HTTPS to SSH
+## Switching Git Repository from HTTPS to SSH
 
 If Git is still asking for a username and password after you set up your ssh keys, you may need to switch the repository from HTTPS to SSH.
 
@@ -48,3 +49,5 @@ If Git is still asking for a username and password after you set up your ssh key
 # Useful Commands
 
 - List identities in SSH agent: `ssh-add -l`
+- Add ssh identity to remote server: `ssh-copy-id -i <file_path>.pub <user>@<host>`
+    - Alternatively: `cat <file_path>.pub | ssh -p <ssh_port> <user>@<host> "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys"`
