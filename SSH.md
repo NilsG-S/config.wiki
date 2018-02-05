@@ -51,3 +51,6 @@ If Git is still asking for a username and password after you set up your ssh key
 - List identities in SSH agent: `ssh-add -l`
 - Add ssh identity to remote server: `ssh-copy-id -i <file_path>.pub <user>@<host>`
     - Alternatively: `cat <file_path>.pub | ssh -p <ssh_port> <user>@<host> "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys"`
+- Using SSH to copy files: `scp <source> <destination>`
+    - B to A while on B: `scp /path/to/file username@a:/path/to/destination`
+    - B to A while on A: `scp username@b:/path/to/file /path/to/destination`
