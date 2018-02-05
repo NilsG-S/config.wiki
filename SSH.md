@@ -1,4 +1,4 @@
-# SSH Setup
+# SSH Client Setup
 
 ## Adding Keys
 
@@ -54,3 +54,14 @@ If Git is still asking for a username and password after you set up your ssh key
 - Using SSH to copy files: `scp <source> <destination>`
     - B to A while on B: `scp /path/to/file username@a:/path/to/destination`
     - B to A while on A: `scp username@b:/path/to/file /path/to/destination`
+
+# SSH Server Setup
+
+## Server Config
+
+- Edit server config: `sudo vi /etc/ssh/sshd_config`
+    - Remember to restart the SSH server afterward: `sudo service ssh restart`
+
+### Hardening
+
+- Set `#PasswordAuthentication yes` to `PasswordAuthentication no` after adding an authorized key

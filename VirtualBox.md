@@ -47,7 +47,5 @@ Where `192.168.56.1` is the IP configured in Host Network Manager, `192.168.56.1
 `enp08s8` refers to the host only network. The name can by identified by running `ip addr` and looking for the item with no IP.
 
 7. `sudo service networking restart`
-
-...Add some SSH hardening here.
-
-8. Install Git: `sudo apt-get install git`
+8. Add SSH hardening (see SSH wiki entry)
+9. Install Git: `sudo apt-get install git`
