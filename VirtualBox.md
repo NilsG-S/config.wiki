@@ -56,7 +56,4 @@ Where `192.168.56.1` is the IP configured in Host Network Manager, `192.168.56.1
 I need to:
 
 - Talk about setting up GitHub SSH
-- Drop out of root user during certain parts of the setup script (sudoing all the time prevents stuff from being accessible)
 - Remove existing Vim install before adding a new one
-- Compute a checksum for Vim 8 and target a specific version of the repository
-- Have the script copy vim configs as well
