@@ -49,6 +49,14 @@ Where `192.168.56.1` is the IP configured in Host Network Manager, `192.168.56.1
 7. `sudo service networking restart`
 8. Add SSH hardening (see SSH wiki entry)
 9. Install Git: `sudo apt-get install git`
-10. Clone the configuration repository `git clone git@github.com:NilsG-S/config.git`
-11. Run `vim.sh`
+10. Clone the configuration repository `https://github.com/NilsG-S/config.git`
+11. Run `sudo ./config/scripts/vim.sh`
 12. Do any additional configuration for Vim
+
+I need to:
+
+- Talk about setting up GitHub SSH
+- Drop out of root user during certain parts of the setup script (sudoing all the time prevents stuff from being accessible)
+- Remove existing Vim install before adding a new one
+- Compute a checksum for Vim 8 and target a specific version of the repository
+- Have the script copy vim configs as well
