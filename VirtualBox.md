@@ -49,3 +49,6 @@ Where `192.168.56.1` is the IP configured in Host Network Manager, `192.168.56.1
 7. `sudo service networking restart`
 8. Add SSH hardening (see SSH wiki entry)
 9. Install Git: `sudo apt-get install git`
+10. `sudo apt install python3-pip`
+11. `pip3 install --upgrade pip`
+12. `pip3 install neovim`
