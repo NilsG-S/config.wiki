@@ -12,4 +12,4 @@
 - Find text in files: `grep -E <pattern to find> <files>`
 - Find files in directory: `find <target directory> -type f -not -path <file pattern to ignore> -a -not -path <file pattern to ignore>`
     - Ex: `find . -type f -not -path './.git/*' -a -not -path './*.swp'`
-    - Find pattern in files: `find . -type f -not -path './.git/*' -a -not -path './*.swp' | xargs grep -E 'message|temp'`
+    - Find pattern in files: `find . -type f -not -path './.git/*' -a -not -path './*.swp' | xargs grep -nE 'message|temp'`
