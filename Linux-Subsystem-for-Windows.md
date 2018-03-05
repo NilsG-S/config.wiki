@@ -16,12 +16,14 @@ Once base WSL is setup:
 2. Get LXRunOffline from: https://github.com/DDoSolitary/LxRunOffline
 3. Put LXRunOffline on the path
 4. Create new instances of the base image with: `lxrunoffline install -n <instance_name> -f <path_to_image> -d C:\software\wsl\<instance_name>`
-5. Do further setup for individual instances, like Go
+5. Run an instance with: `lxrunoffline run -n <instance_name>`
+6. Do further setup for individual instances, like Go
 
 ### Notes
 
 - `lxrunoffline help` gets a list of commands
 - `lxrunoffline <command> --help` gets options for a command
+- You start off logged in as root, so you can log in to a user via: `login <username>`
 
 # Useful Commands
 
