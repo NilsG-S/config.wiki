@@ -7,6 +7,7 @@
 5. Go to the Microsoft Store and install Ubuntu
 6. Run "bash.exe" and follow the instructions (including user setup)
 7. Setup GitHub SSH (as per the SSH wiki)
+8. Setup Git email and name
 
 ## LXRunOffline
 
