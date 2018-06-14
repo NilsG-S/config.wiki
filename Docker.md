@@ -33,3 +33,8 @@ List images:
 Remove images:
 
 - `docker rmi <image_id>`
+
+Copy files:
+
+- Out of containers: `docker cp <container_id>:<absolute_path> <path>`
+- Into containers: `docker cp <path> <container_id>:<absolute_path>`
