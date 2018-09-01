@@ -14,3 +14,4 @@
     - Ex: `find . -type f -not -path './.git/*' -a -not -path './*.swp'`
     - Find pattern in files: `find . -type f -not -path './.git/*' -a -not -path './*.swp' | xargs grep -nE 'message|temp'`
 - Login to a specific user via: `login <username>`
+- List available versions of package: `apt-cache madison <package name>`
